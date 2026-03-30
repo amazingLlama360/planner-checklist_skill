@@ -1,0 +1,2 @@
+What it teaches Claude to build: the full interactive HTML planner — checkboxes, localStorage persistence, rollover logic, today detection, progress counters, collapse/expand, tag system, and the warm editorial aesthetic (Instrument Serif + DM Sans + DM Mono).
+When it triggers: any time someone asks for a schedule, weekly plan, spring break plan, study plan, checklist, or says "make this interactive" / "let me check things off" / "save as artifact."
